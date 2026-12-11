@@ -1,0 +1,4 @@
+vk-api==11.9.9
+psycopg2-binary==2.9.10
+requests>=2.31,<3
+Pillow>=10,<12
